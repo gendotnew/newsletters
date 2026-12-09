@@ -56,6 +56,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Investing
 
 - [Capital Minded](http://capitalminded.com/) - Weekly intelligence brief on navigating the index fund age, understanding the economy, and hacking capitalism.
+- [Professional Trading School - Daily COT Notes](https://martintgeorge.substack.com/) - Daily notes on how hedge funds and other trader groups are positioned in futures markets, from CFTC Commitments of Traders data. ([Archive](https://martintgeorge.substack.com/archive))
 
 ## iOS
 
